@@ -1,0 +1,158 @@
+Lean (version 4.22.0, x86_64-w64-windows-gnu, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)
+>>> PolygonGap
+'Plane.Polygon.difference_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.zonotope_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.Polygon.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.Pack.polygon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.finite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.eventual_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.Polygon.distinct_by_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.sorted_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.convergence_of_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.liminf_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.B_limit_if_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.bottom_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.strict_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PolygonGap
+>>> PolygonTools
+'Lattice.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.blocks_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.omega_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.three_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.Iso.iso_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.Iso.polygon_isoperimetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PolygonTools
+>>> OrderKey
+OK OrderKey
+>>> Cycle
+OK Cycle
+>>> Geometry
+'Plane.Polygon.kernel_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.realize_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Geometry
+>>> Width
+'Plane.Polygon.small_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Width
+>>> Primitive
+OK Primitive
+>>> Clones
+OK Clones
+>>> Count
+OK Count
+>>> Budget
+OK Budget
+>>> Fresh
+OK Fresh
+>>> Fill
+OK Fill
+>>> Design
+OK Design
+>>> Sizes
+OK Sizes
+>>> Assembly
+OK Assembly
+>>> Spread
+'Plane.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Spread
+>>> Limits
+'Plane.area_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Limits
+>>> Table
+'Plane.Strip.area_test' depends on axioms: [propext]
+OK Table
+>>> Window
+OK Window
+>>> Strips
+OK Strips
+>>> StripArea
+'Plane.Strip.ref_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK StripArea
+>>> Sharp
+'Plane.Strip.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.Strip.improved' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Sharp
+Lean (version 4.22.0, x86_64-w64-windows-gnu, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)
+>>> Sieve
+'Plane.Sieve.certificate' depends on axioms: [propext]
+OK Sieve
+>>> Mean
+OK Mean
+>>> Weight
+OK Weight
+>>> RowsBound
+OK RowsBound
+>>> Polar
+OK Polar
+>>> Chord
+OK Chord
+>>> Bridge
+OK Bridge
+>>> Band
+OK Band
+>>> Tubes
+OK Tubes
+>>> Layers
+OK Layers
+>>> Summation
+'Plane.Cloud.polar_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Summation
+>>> CubicBound
+'Plane.Cloud.cubic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK CubicBound
+Lean (version 4.22.0, x86_64-w64-windows-gnu, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)
+>>> Halves
+OK Halves
+>>> Lower
+'Plane.ordinary_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.ratio_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Lower
+>>> Result
+'Plane.Polygon.vertices_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.Polygon.single_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.lattice_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Result
+Lean (version 4.22.0, x86_64-w64-windows-gnu, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)
+>>> WeightsP
+OK WeightsP
+>>> LeafRec
+OK LeafRec
+>>> PoissonTail
+OK PoissonTail
+>>> Flow
+'Spider.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Flow
+>>> LastArm
+'Spider.last_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK LastArm
+>>> PathLaw
+'Spider.path_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PathLaw
+>>> SpiderLaw
+'Spider.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.explicit_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SpiderLaw
+>>> Threshold
+'Spider.near_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Threshold
+>>> DistanceLaw
+'Spider.reverse_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.ratio_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DistanceLaw
+>>> TreeCheck
+'Spider.all_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.delete_tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.last_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.path_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK TreeCheck
+>>> Refutation
+'Spider.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Refutation
+>>> Uniform
+'Spider.uniform_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.sufficient_fuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.false_even_on_spiders' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Uniform

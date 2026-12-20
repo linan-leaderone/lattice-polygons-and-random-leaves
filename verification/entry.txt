@@ -1,0 +1,64 @@
+Plane.lattice_result :
+  Filter.Tendsto (fun n => Plane.A n / ↑n ^ 3) Filter.atTop (nhds (Plane.bottom false)) ∧
+    Filter.Tendsto (fun n => Plane.B n / ↑n ^ 3) Filter.atTop (nhds (Plane.bottom true)) ∧
+      200 / (1107 * Real.pi ^ 2) ≤ Plane.bottom false ∧
+        Plane.bottom false < Plane.bottom true ∧
+          16 / 15 * Plane.bottom false ≤ Plane.bottom true ∧
+            Plane.bottom true < 4 / 135 ∧
+              Filter.Tendsto (fun n => Plane.B n / Plane.A n) Filter.atTop
+                  (nhds (Plane.bottom true / Plane.bottom false)) ∧
+                16 / 15 ≤ Plane.bottom true / Plane.bottom false ∧
+                  Plane.bottom true / Plane.bottom false < 161843 / 100000
+Plane.Strip.upper : Plane.bottom true ≤ 98598014912408 / 3 / 103520 ^ 3
+Plane.improved_ratio : Plane.bottom true / Plane.bottom false < 161843 / 100000
+Plane.Polygon.single_cycle {ι : Type} [Fintype ι] (P : Plane.Polygon ι) (hn : 3 ≤ Fintype.card ι) (i q : ι) :
+  ∃ k, (⇑P.next)^[k] i = q
+Plane.Polygon.vertices_injective {ι : Type} [Fintype ι] (P : Plane.Polygon ι) : Function.Injective P.v
+Plane.attained (d : Bool) {n : ℕ} (hn : 3 ≤ n) : Plane.minimum d n ∈ Plane.values d n
+'Plane.lattice_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.Strip.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.improved_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.Polygon.single_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.Polygon.vertices_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.area_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.liminf_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane.Sieve.certificate' depends on axioms: [propext]
+'Plane.Cloud.polar_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spider.spider_upper {u : ℕ} (hu : 10 ≤ u) : Spider.spiderCollision (u ^ 4) (u ^ 12) ≤ 4 / ↑u ^ 10 + 4 / ↑u ^ 9
+Spider.path_lo {u : ℕ} (hu : 0 < u) : 1 / (2 * ↑u ^ 8) ≤ Spider.pathCollision (u ^ 16)
+Spider.refutation {u : ℕ} (hu : 10 ≤ u) :
+  (Spider.vertices (u ^ 4) (u ^ 12)).card = u ^ 16 + 1 ∧
+    4 ≤ u ^ 16 + 1 ∧
+      Spider.branching (u ^ 4) (u ^ 12) ∧
+        1 ≤ u ^ 16 ∧
+          Spider.spiderCollision (u ^ 4) (u ^ 12) < Spider.pathCollision (u ^ 16) ∧
+            1 - Spider.pathNear (u ^ 16) 1 < 1 - Spider.spiderNear (u ^ 4) (u ^ 12) 1
+Spider.explicit_counterexample : Spider.spiderCollision (10 ^ 4) (10 ^ 12) < Spider.pathCollision (10 ^ 16)
+Spider.false_even_on_spiders : ¬Spider.path_claim
+Spider.near_counterexample {u k : ℕ} (hk : 0 < k) (hu : 32 * k ≤ u) :
+  Spider.spiderNear (u ^ 4) (u ^ 12) k < Spider.pathNear (u ^ 16) k
+Spider.ratio_zero {k : ℕ} (hk : 0 < k) :
+  Filter.Tendsto (fun u => Spider.spiderNear (u ^ 4) (u ^ 12) k / Spider.pathNear (u ^ 16) k) Filter.atTop (nhds 0)
+Spider.uniform_step {m : ℕ} {x : Fin m → ℕ} (h : 2 ≤ (Spider.live x).card) (f : (Fin m → ℕ) → ℝ) (k : ℕ) :
+  Spider.run f (k + 1) x = (∑ v ∈ Spider.leaves x, Spider.run f k (Spider.remove x v)) / ↑(Spider.leaves x).card
+Spider.sufficient_fuel {m : ℕ} (f : (Fin m → ℕ) → ℝ) {x : Fin m → ℕ} (k l : ℕ) (hk : Spider.mass x ≤ k)
+  (hl : Spider.mass x ≤ l) : Spider.run f k x = Spider.run f l x
+'Spider.spider_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.path_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.explicit_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.false_even_on_spiders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.near_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.ratio_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.rooted' does not depend on any axioms
+'Spider.all_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.leaves_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.removed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.last_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.path_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.uniform_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.sufficient_fuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.path_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spider.point_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
